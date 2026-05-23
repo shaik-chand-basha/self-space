@@ -1,0 +1,56 @@
+<svg width="160" height="36" viewBox="0 0 160 36" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>SelfSpace sidebar logo</title>
+  <desc>SelfSpace compact horizontal logo — small icon mark beside the wordmark, for sidebar navigation</desc>
+
+  <defs>
+    <style>
+      .wm-self  { font-family: Inter, -apple-system, sans-serif; font-size: 17px; font-weight: 500; fill: #1e293b; letter-spacing: -0.02em; }
+      .wm-space { font-family: Inter, -apple-system, sans-serif; font-size: 17px; font-weight: 400; fill: #64748b; letter-spacing: -0.02em; }
+
+      @media (prefers-color-scheme: dark) {
+        .wm-self  { fill: #e2e8f0; }
+        .wm-space { fill: #64748b; }
+        .sb-frame { stroke: #818cf8; }
+        .sb-q1 { fill: #818cf8; } .sb-q2 { fill: #4f46e5; }
+        .sb-q3 { fill: #34d399; } .sb-q4 { fill: #10b981; }
+        .sb-center-outer { fill: #ffffff; }
+        .sb-center-inner { fill: #818cf8; }
+      }
+
+      .sb-frame { stroke: #6366f1; }
+      .sb-q1 { fill: #6366f1; } .sb-q2 { fill: #4338ca; }
+      .sb-q3 { fill: #10b981; } .sb-q4 { fill: #047857; }
+      .sb-center-outer { fill: #ffffff; }
+      .sb-center-inner { fill: #6366f1; }
+    </style>
+  </defs>
+
+  <!-- ── Icon Mark — 36×36 box, centred at 18,18 ── -->
+  <g transform="translate(18, 18)">
+
+    <!-- Outer rounded square -->
+    <rect x="-13" y="-13" width="26" height="26" rx="6"
+          class="sb-frame" fill="none" stroke-width="1" opacity="0.2"/>
+
+    <!-- Quadrant slices (r=9) -->
+    <path d="M0,0 L9,0 A9,9 0 0,0 0,-9 Z"  class="sb-q1" opacity="0.92"/>
+    <path d="M0,0 L-9,0 A9,9 0 0,0 0,9 Z"  class="sb-q2" opacity="0.88"/>
+    <path d="M0,0 L0,-9 A9,9 0 0,0 -9,0 Z" class="sb-q3" opacity="0.82"/>
+    <path d="M0,0 L0,9 A9,9 0 0,0 9,0 Z"   class="sb-q4" opacity="0.78"/>
+
+    <!-- Cross dividers -->
+    <line x1="-9" y1="0" x2="9" y2="0" class="sb-frame" stroke-width="0.4" opacity="0.2"/>
+    <line x1="0" y1="-9" x2="0" y2="9" class="sb-frame" stroke-width="0.4" opacity="0.2"/>
+
+    <!-- Centre dot -->
+    <circle cx="0" cy="0" r="2"   class="sb-center-outer" opacity="0.95"/>
+    <circle cx="0" cy="0" r="1"   class="sb-center-inner"/>
+
+  </g>
+
+  <!-- ── Wordmark ── -->
+  <text x="36" y="23">
+    <tspan class="wm-self">Self</tspan><tspan class="wm-space">Space</tspan>
+  </text>
+
+</svg>

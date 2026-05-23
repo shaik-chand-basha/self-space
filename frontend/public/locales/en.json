@@ -1,0 +1,13 @@
+{
+    "project": {
+        "name": "SelfSpace",
+        "description": "A personal knowledge management system"
+    },
+    "home": {
+        "title": "Home",
+        "welcome": "Welcome to the $t(project.name)!",
+        "description": "Finance, habits, goals, wellness, and daily planning - all connected in one personal space. Stop juggling apps. Start seeing the full picture.",
+        "loadingSpace": "Loading your space..."
+    },
+    "common": {}
+}

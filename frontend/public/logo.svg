@@ -1,0 +1,82 @@
+<svg width="320" height="220" viewBox="0 0 320 220" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>SelfSpace main logo</title>
+  <desc>SelfSpace full vertical logo — geometric quartered circle mark above the wordmark</desc>
+
+  <defs>
+    <style>
+      .wordmark-self  { font-family: Inter, -apple-system, sans-serif; font-size: 42px; font-weight: 500; fill: #1e293b; letter-spacing: -0.03em; }
+      .wordmark-space { font-family: Inter, -apple-system, sans-serif; font-size: 42px; font-weight: 400; fill: #64748b; letter-spacing: -0.03em; }
+      .tagline        { font-family: Inter, -apple-system, sans-serif; font-size: 11px; font-weight: 400; fill: #94a3b8; letter-spacing: 0.12em; }
+
+      @media (prefers-color-scheme: dark) {
+        .wordmark-self  { fill: #e2e8f0; }
+        .wordmark-space { fill: #94a3b8; }
+        .tagline        { fill: #475569; }
+        .frame-ring     { stroke: #818cf8; }
+        .divider-line   { stroke: #818cf8; }
+        .q1 { fill: #818cf8; } .q2 { fill: #4f46e5; }
+        .q3 { fill: #34d399; } .q4 { fill: #10b981; }
+        .dot-corner { fill: #34d399; }
+        .dot-center-outer { fill: #ffffff; }
+        .dot-center-inner { fill: #818cf8; }
+        .wordmark-dot { fill: #34d399; }
+      }
+
+      .frame-ring     { stroke: #6366f1; }
+      .divider-line   { stroke: #6366f1; }
+      .q1 { fill: #6366f1; } .q2 { fill: #4338ca; }
+      .q3 { fill: #10b981; } .q4 { fill: #047857; }
+      .dot-corner { fill: #10b981; }
+      .dot-center-outer { fill: #ffffff; }
+      .dot-center-inner { fill: #6366f1; }
+      .wordmark-dot { fill: #10b981; }
+    </style>
+  </defs>
+
+  <!-- ── Icon Mark — centred at 160, top area ── -->
+  <g transform="translate(160, 88)">
+
+    <!-- Outer rounded square -->
+    <rect x="-50" y="-50" width="100" height="100" rx="20"
+          class="frame-ring" fill="none" stroke-width="1" opacity="0.18"/>
+
+    <!-- Orbit ring -->
+    <circle cx="0" cy="0" r="34" class="frame-ring" fill="none" stroke-width="0.75" opacity="0.2"/>
+
+    <!-- Quadrant slices -->
+    <path d="M0,0 L34,0 A34,34 0 0,0 0,-34 Z"  class="q1" opacity="0.92"/>
+    <path d="M0,0 L-34,0 A34,34 0 0,0 0,34 Z"  class="q2" opacity="0.88"/>
+    <path d="M0,0 L0,-34 A34,34 0 0,0 -34,0 Z" class="q3" opacity="0.82"/>
+    <path d="M0,0 L0,34 A34,34 0 0,0 34,0 Z"   class="q4" opacity="0.78"/>
+
+    <!-- Cross dividers -->
+    <line x1="-34" y1="0" x2="34" y2="0" class="divider-line" stroke-width="0.5" opacity="0.25"/>
+    <line x1="0" y1="-34" x2="0" y2="34" class="divider-line" stroke-width="0.5" opacity="0.25"/>
+
+    <!-- Corner accent dots -->
+    <circle cx="0"   cy="-44" r="2.5" class="dot-corner" opacity="0.65"/>
+    <circle cx="44"  cy="0"   r="2.5" class="dot-corner" opacity="0.65"/>
+    <circle cx="0"   cy="44"  r="2.5" class="dot-corner" opacity="0.65"/>
+    <circle cx="-44" cy="0"   r="2.5" class="dot-corner" opacity="0.65"/>
+
+    <!-- Centre dot -->
+    <circle cx="0" cy="0" r="5"   class="dot-center-outer" opacity="0.95"/>
+    <circle cx="0" cy="0" r="2.5" class="dot-center-inner"/>
+
+  </g>
+
+  <!-- ── Wordmark ── -->
+  <text text-anchor="middle" x="160" y="163">
+    <tspan class="wordmark-self">Self</tspan><tspan class="wordmark-space">Space</tspan>
+  </text>
+
+  <!-- Accent dot after wordmark -->
+  <circle cx="276" cy="152" r="4.5" class="wordmark-dot"/>
+
+  <!-- ── Tagline ── -->
+  <text class="tagline" text-anchor="middle" x="160" y="187">YOUR PERSONAL LIFE OS</text>
+
+  <!-- ── Underline ── -->
+  <line x1="100" y1="200" x2="220" y2="200" class="divider-line" stroke-width="0.5" opacity="0.2"/>
+
+</svg>
